@@ -69,5 +69,6 @@ Il codice relativo all’implementazione del frontend, del backend, della pipeli
 
 # Gli Autori
 
-- Francesco Scognamiglio
 - Felice Micillo
+- Francesco Scognamiglio
+
